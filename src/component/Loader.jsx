@@ -13,7 +13,7 @@ const RANK = (() => {
 
 /* Loading screen: tombol play, kotak yang terisi blok hitam, dan persentase.
    Persentase menunggu aset siap (ready) dan tidak lebih cepat dari minMs. */
-export default function Loader({ ready, onExit, onDone, minMs = 2200 }) {
+export default function Loader({ ready, onExit, onDone, minMs = 1100 }) {
   const [p, setP] = useState(0);
   const [exiting, setExiting] = useState(false);
   const readyRef = useRef(ready);
